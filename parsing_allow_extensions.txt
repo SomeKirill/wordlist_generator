@@ -134,3 +134,30 @@ webprojn
 py
 
 
+html
+htm
+js
+json
+md
+yml
+yaml
+map
+do
+action
+cfm
+ashx
+asmx
+svc
+wsdl
+env
+toml
+conf
+cnf
+sqlite
+swp
+orig
+save
+dist
+properties
+jsonp
+graphql

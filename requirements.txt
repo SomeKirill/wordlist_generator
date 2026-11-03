@@ -1,2 +1,3 @@
-aiohttp==3.7.4
-beautifulsoup4==4.9.3
+aiohttp>=3.14.5,<4
+beautifulsoup4>=4.15.0,<5
+lxml>=6.1.3

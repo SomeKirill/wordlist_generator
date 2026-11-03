@@ -1,0 +1,8 @@
+# Only needed for -x neighbours (and --pool web). compose and the base modes need none of these.
+-r requirements.txt
+numpy>=2.3
+onnxruntime>=1.31.1
+tokenizers>=0.23.3
+huggingface_hub>=2.4.0
+scikit-learn>=1.9.1
+wordfreq>=3.1.1
